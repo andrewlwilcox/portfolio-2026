@@ -42,7 +42,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#ff07ef",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/6a31896e028c8b985246758a_OpenAI%2010%20Years%20Final.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/OpenAI-10-Years-Final.gif"
     },
     {
       "id": "google-safer",
@@ -65,7 +65,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#035aa6",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/65de3a80c9ede872df0b5d74_Safer-with-Google-Thumb-Vid-2.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Safer-with-Google-Thumb-Vid-2.gif"
     },
     {
       "id": "airbnb",
@@ -89,7 +89,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#f2441d",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/68a368a189d955a542cdd593_GIF-Airbnb-Motorcycle.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/GIF-Airbnb-Motorcycle.gif"
     },
     {
       "id": "bose-alexa",
@@ -116,7 +116,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#f294c8",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae523724342de494e_Alexa-%2B-Bose-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Alexa-Bose-Animated-Thumb-Vid.gif"
     },
     {
       "id": "google-unblur",
@@ -139,7 +139,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#03c045",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/65aaf54c6de8f313c3c3cf14_Google-Pixel-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Google-Pixel-Thumb-Vid.gif"
     },
     {
       "id": "meta",
@@ -163,7 +163,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#128fff",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/630f93736ffda17b147d5c8d_IRL-to-Avatar.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/IRL-to-Avatar.gif"
     },
     {
       "id": "motorola-e",
@@ -186,7 +186,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#128fff",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae523725e1bde495e_Moto-E-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Moto-E-Animated-Thumb-Vid.gif"
     },
     {
       "id": "amazon-alexa",
@@ -209,7 +209,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#f2137b",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae523722e82de495b_AMZN-College-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/AMZN-College-Animated-Thumb-Vid.gif"
     },
     {
       "id": "nike-china",
@@ -237,7 +237,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#44daa7",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae52372923dde494f_Asian-Games-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Asian-Games-Animated-Thumb-Vid.gif"
     },
     {
       "id": "arconic",
@@ -261,7 +261,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#ffc022",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae52372b5c6de4948_Arconic-Animated-Thumb.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Arconic-Animated-Thumb.gif"
     },
     {
       "id": "motorola-x",
@@ -283,7 +283,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#8100ff",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae52372e322de4953_Moto-X-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Moto-X-Animated-Thumb-Vid.gif"
     },
     {
       "id": "start-here",
@@ -292,12 +292,12 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#8100ff",
-      "hoverGifUrl": "https://uploads-ssl.webflow.com/62ceeddae52372bb40de4732/62ceeddae52372091cde4950_Ecostrust-Animated-Thumb-Vid.gif",
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Ecostrust-Animated-Thumb-Vid.gif",
       "videos": [
         "https://www.vimeo.com/540864252"
       ],
       "images": [
-        "https://uploads-ssl.webflow.com/62ceeddae52372bb40de4732/62ceeddae52372091cde4950_Ecostrust-Animated-Thumb-Vid.gif",
+        "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Ecostrust-Animated-Thumb-Vid.gif",
         "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
         "https://images.unsplash.com/photo-1618005198143-e52834643038?auto=format&fit=crop&w=1200&q=80"
       ],
@@ -325,7 +325,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#ff07ef",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae5237229d6de494d_AMZN-Halo-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/AMZN-Halo-Animated-Thumb-Vid.gif"
     },
     {
       "id": "everyday",
@@ -334,12 +334,12 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#035aa6",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae523723545de495c_Target-Everday-Animated-Thumb-Vid.gif",
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Target-Everday-Animated-Thumb-Vid.gif",
       "videos": [
         "https://www.vimeo.com/643995866/23a64db20d"
       ],
       "images": [
-        "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae523723545de495c_Target-Everday-Animated-Thumb-Vid.gif",
+        "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Target-Everday-Animated-Thumb-Vid.gif",
         "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1200&q=80",
         "https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1200&q=80"
       ],
@@ -367,7 +367,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#ff07ef",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae52372b749de497f__Cook-with-Alexa-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/Cook-with-Alexa-Animated-Thumb-Vid.gif"
     },
     {
       "id": "book-that-is-a-raincoat",
@@ -392,7 +392,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#035aa6",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae5237245f6de494c_BTIARC-Animated-Thumb-Vid.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/BTIARC-Animated-Thumb-Vid.gif"
     },
     {
       "id": "some-kind-of-quest",
@@ -420,7 +420,7 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "#f2441d",
-      "hoverGifUrl": "https://cdn.prod.website-files.com/62ceeddae52372bb40de4732/62ceeddae5237226c0de497e_SKOQ-Animated-Thumb-Vid-3.gif"
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/SKOQ-Animated-Thumb-Vid-3.gif"
     },
     {
       "id": "my-own-summer",
@@ -429,10 +429,10 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "hsla(12, 87.15%, 51.94%, 1.00)",
-      "hoverGifUrl": "https://uploads-ssl.webflow.com/62ceeddae52372bb40de4732/62ceeddae52372dc27de4906_kevin-mueller-KBHqwZ4z69Y-unsplash.jpg",
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/kevin-mueller-KBHqwZ4z69Y-unsplash.jpg",
       "videos": [],
       "images": [
-        "https://uploads-ssl.webflow.com/62ceeddae52372bb40de4732/62ceeddae52372dc27de4906_kevin-mueller-KBHqwZ4z69Y-unsplash.jpg",
+        "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/kevin-mueller-KBHqwZ4z69Y-unsplash.jpg",
         "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=1200&q=80",
         "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80"
       ],
@@ -446,10 +446,10 @@ export const portfolioData = {
       "role": "CREATIVE DIRECTOR",
       "year": "2024",
       "hoverBgColor": "hsla(267, 84.33%, 51.80%, 1.00)",
-      "hoverGifUrl": "https://uploads-ssl.webflow.com/62ceeddae52372bb40de4732/62ceeddae52372994cde4900_seven-wordsArtboard-1-copy-8.jpg",
+      "hoverGifUrl": "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/seven-words-Artboard-1-copy-8.jpg",
       "videos": [],
       "images": [
-        "https://uploads-ssl.webflow.com/62ceeddae52372bb40de4732/62ceeddae52372994cde4900_seven-wordsArtboard-1-copy-8.jpg",
+        "https://raw.githubusercontent.com/andrewlwilcox/creative-portfolio-assets/main/seven-words-Artboard-1-copy-8.jpg",
         "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1200&q=80",
         "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
       ],
